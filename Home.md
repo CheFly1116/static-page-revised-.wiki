@@ -15,7 +15,8 @@
 
 Pokemon Battle Simulator Project
 
-pokemonshowdown.com
+[pokemonsimulator](pokemonshowdown.com)
+<pokemonshowdown.com>
 
 ![pokemonshowdown.jpg] (https://www.google.com/imgres?imgurl=https%3A%2F%2Fplay.pokemonshowdown.com%2Ffavicon.ico&imgrefurl=https%3A%2F%2Fplay.pokemonshowdown.com%2F&docid=Pa35ZmBYT8fqVM&tbnid=vAp1RkEmWH_RFM%3A&vet=10ahUKEwi-k7SDmIniAhWMWrwKHUPvAY4QMwg-KAEwAQ..i&w=256&h=256&bih=674&biw=1536&q=pokemonshowdown&ved=0ahUKEwi-k7SDmIniAhWMWrwKHUPvAY4QMwg-KAEwAQ&iact=mrc&uact=8)
 
