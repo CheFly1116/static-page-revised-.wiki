@@ -1,4 +1,0 @@
-	*italic*		_italic_
-	 **bold**	__bold__
-	~~취소선~~
-	<u>밑줄</u>
